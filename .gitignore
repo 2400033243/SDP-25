@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+
+.gradle/
+**/.gradle/
+build/
+**/build/
+.metadata/
+.idea/
+*.log
+.DS_Store
